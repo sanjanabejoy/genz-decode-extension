@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+
+<style>
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body{
+width:280px;
+font-family:'Segoe UI', system-ui, sans-serif;
+background:#FAFAFA;
+color:#1F2937;
+}
+
+.body{
+padding:16px;
+}
+
+.toggle-row{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:16px;
+}
+
+.toggle-label{
+font-size:13px;
+font-weight:500;
+}
+
+.toggle{
+position:relative;
+width:44px;
+height:24px;
+}
+
+.toggle input{
+opacity:0;
+width:0;
+height:0;
+}
+
+.toggle-slider{
+position:absolute;
+cursor:pointer;
+inset:0;
+background:#D1D5DB;
+border-radius:24px;
+transition:background 0.15s ease;
+}
+
+.toggle-slider::before{
+content:'';
+position:absolute;
+height:18px;
+width:18px;
+left:3px;
+bottom:3px;
+background:white;
+border-radius:50%;
+transition:transform 0.15s ease;
+}
+
+.toggle input:checked + .toggle-slider{
+background:#8B5CF6;
+}
+
+.toggle input:checked + .toggle-slider::before{
+transform:translateX(20px);
+}
+
+.status{
+display:flex;
+align-items:center;
+gap:6px;
+font-size:11px;
+color:#6B7280;
+margin-bottom:12px;
+}
+
+.status-dot{
+width:6px;
+height:6px;
+border-radius:50%;
+background:#10B981;
+}
+
+.status-dot.off{
+background:#D1D5DB;
+}
+
+#slangInput{
+width:100%;
+padding:8px;
+border-radius:6px;
+border:1px solid #E5E7EB;
+margin-bottom:12px;
+font-size:12px;
+}
+
+.link-row a{
+display:block;
+font-size:12px;
+color:#8B5CF6;
+text-decoration:none;
+font-weight:500;
+}
+
+.link-row a:hover{
+text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="body">
+
+<div class="toggle-row">
+<span class="toggle-label">Slang Translation</span>
+
+<label class="toggle">
+<input type="checkbox" id="toggleSwitch" checked />
+<span class="toggle-slider"></span>
+</label>
+
+</div>
+
+<div class="status">
+<span class="status-dot" id="statusDot"></span>
+<span id="statusText">Type slang to decode</span>
+</div>
+
+<input
+id="slangInput"
+type="text"
+placeholder="Type slang (ex: bussin)"
+/>
+
+<div class="link-row">
+<a href="#" id="dictLink">Open Slang Dictionary →</a>
+</div>
+
+</div>
+
+<!-- IMPORTANT -->
+<script src="slang-data.js"></script>
+<script src="popup.js"></script>
+
+</body>
+</html>

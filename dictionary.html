@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>GenZ Slang Dictionary</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', Arial;
+background: linear-gradient(135deg,#f3f4f6,#e0e7ff);
+padding:40px;
+margin:0;
+}
+
+h1{
+color:#6D28D9;
+font-size:32px;
+margin-bottom:30px;
+}
+
+#dictionary{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.word{
+background:white;
+padding:18px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:transform 0.2s ease;
+border-left:6px solid #8B5CF6;
+}
+
+.word:hover{
+transform:translateY(-5px);
+}
+
+.word strong{
+font-size:20px;
+color:#111827;
+}
+
+.meaning{
+margin-top:8px;
+color:#374151;
+font-size:14px;
+}
+
+.example{
+margin-top:8px;
+font-style:italic;
+color:#6B7280;
+font-size:13px;
+}
+
+.category{
+margin-top:10px;
+display:inline-block;
+background:#ede9fe;
+color:#6D28D9;
+padding:4px 10px;
+border-radius:20px;
+font-size:12px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>✨ GenZ Slang Dictionary</h1>
+
+<div id="dictionary"></div>
+
+<script src="slang-data.js"></script>
+<script src="dictionary.js"></script>
+
+</body>
+
+</html>
