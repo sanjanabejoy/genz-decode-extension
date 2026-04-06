@@ -12,6 +12,7 @@ A Chrome extension that translates Gen Z slang in real-time on WhatsApp Web.
 - JavaScript
 - Chrome Extensions API
 - DOM & MutationObserver
+- HTML,CSS
 
 ## Installation
 1. Clone repo
